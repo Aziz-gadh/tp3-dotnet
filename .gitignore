@@ -1,0 +1,46 @@
+# Build
+bin/
+obj/
+out/
+
+# Visual Studio / Rider
+.vs/
+.idea/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# VS Code
+.vscode/
+
+# Publish / packages
+[Oo]bj/
+[Bb]in/
+[Ll]og/
+[Ll]ogs/
+publish/
+*.nupkg
+**/packages/*
+
+# Tests
+TestResults/
+[Tt]est[Rr]esult*/
+
+# Données locales
+*.db
+*.db-shm
+*.db-wal
+*.mdf
+*.ldf
+
+# Secrets et configuration locale
+secrets.json
+appsettings.Development.json
+appsettings.Local.json
+*.pem
+*.key
+
+# OS
+.DS_Store
+Thumbs.db
